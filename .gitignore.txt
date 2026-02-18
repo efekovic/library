@@ -1,0 +1,16 @@
+# Library data file (contains personal book data, do not commit)
+library.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
